@@ -36,7 +36,6 @@ to hear about how it works and if you run into any problems.
 Increasing 'maxgap' may increase the statistics of returned DMRs but 
 at the expensive a larger number of tests and therefore more stringent adjustment
 for multiple tests.  
-
 This is because a larger 'maxgap' value allows candidate DMRs to have a greater 
 distances between consecutive sites with EWAS p < `p.cutoff` (default 0.05)
 and therefore to cover more of the genome. 
